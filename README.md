@@ -416,3 +416,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### [1.1.0] - 2025-12-01
 ...
+
+
+---
+
+Crafted with ❤️ by the DarioRinald/portracker team.
+
+If this project helps you, please give it a ⭐ — it means a lot!
+
+[![Follow](https://img.shields.io/badge/follow-DarioRinald-blue?style=social&logo=github)](https://github.com/DarioRinald)
+[![Twitter](https://img.shields.io/twitter/follow/DarioRinald?style=social)](https://twitter.com/DarioRinald)
+
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Back to top](https://img.shields.io/badge/Back-to%20top-9ca3af)](#repo)
